@@ -2,6 +2,7 @@
 import streamlit as st
 import pandas as pd
 import plotly.express as px
+import time
 
 from src.environment import AD_PROBABILITIES
 from src.algorithms import (
