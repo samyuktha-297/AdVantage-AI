@@ -57,6 +57,24 @@ The dataset is used for understanding the advertisement environment and analyzin
 
 This is a synthetic simulation, not a connection to a real advertising platform or live user data.
 
+## Algorithms Explained
+
+### 1. Random Selection
+Selects an advertisement randomly without considering previous rewards. It provides a baseline for comparison.
+
+### 2. Epsilon-Greedy
+Balances exploration and exploitation:
+- Exploration: Selects a random advertisement.
+- Exploitation: Selects the advertisement with the highest estimated CTR.
+- Epsilon controls the probability of exploration.
+
+### 3. Upper Confidence Bound (UCB)
+Selects advertisements using estimated CTR and an exploration bonus. Advertisements with fewer selections can receive higher exploration scores.
+
+### Exploration vs Exploitation
+
+Exploration discovers potentially better advertisements, while exploitation uses the current best-known advertisement to maximize clicks.
+
 ## Technology Stack
 
 - Python
