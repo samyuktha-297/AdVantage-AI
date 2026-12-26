@@ -171,3 +171,22 @@ Core simulation engine and interactive dashboard features implemented. Final val
 ---
 
 **AdVantage AI – Learn, Experiment, Compare and Optimize.**
+## How to Use AdVantage AI
+
+1. Launch the application using Streamlit.
+2. Select an advertisement selection algorithm.
+3. Configure the number of simulation rounds.
+4. Adjust the epsilon parameter for Epsilon-Greedy.
+5. Run the simulation.
+6. Explore the Algorithm Arena to compare strategies.
+7. Visit AI Learning Journey to understand the learning process.
+8. Use Experiment Lab to experiment with epsilon values.
+9. Explore Smart Insights for automatic performance analysis.
+10. Download Excel and CSV reports from the application.
+
+## Testing
+
+Run the following command to validate the simulation engine:
+
+```bash
+python test_engine.py
